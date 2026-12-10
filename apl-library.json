@@ -3,7 +3,7 @@
  "package": "qdk",
  "version": "1.0.0",
  "title": "مكتبة qdk للغة APL",
- "description": "مكتبة qdk للغة APL. كلمات عربية للغة APL تلف حزمة qdk.",
+ "description": "تطوير برامج الكم بأسماء عربية: الدوائر والتحليل والموارد.",
  "entry": "qdk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
